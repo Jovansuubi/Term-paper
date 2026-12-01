@@ -3,82 +3,123 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Gallery — Suubi T Jovan Sserubo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-   <a class="visually-hidden-focusable" href="#main">Skip to content</a>
-<nav class="navbar navbar-expand-md navbar-dark sticky-top site-nav">
- <div class="container">
-  <a class="navbar-brand" href="index.html">Suubi T JovanSserubo</a>
-  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-  <div class="collapse navbar-collapse" id="nav">
-   <ul class="navbar-nav ms-auto">
-    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-    <li class="nav-item"><a class="nav-link active" aria-current="page" href="gallery.html">Gallery</a></li>
-    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-   </ul>
-  </div>
- </div>
-</nav>
-    <a href="index.html" class="btn btn-primary">Home</a>
-     <a href="about.html" class="btn btn-primary">About Me</a>
-    <a href="contact.html" class="btn btn-primary">Contact</a>
-    <div class="container mt-5">
-        <h1 class="text-center">My Media Gallery</h1>
-        <section class="container my-4">
-            <h2 class="textt-center mb-4">Images</h2>
-            <div class="row g-4">
-                <div class="col-12 col-md-6">
-                    <div class="card gallery-card h-100">
-                    <img src="jovan.jpg" alt="jovan" class="img-fluid rounded-circle mx-auto d-block" style="width: 200px; height: 200px;">
-                    <div class="card-body"></div>
-                    <p class="text-center">Jovan Sserubo</p>
+    <a class="visually-hidden-focusable" href="#main">Skip to content</a>
+
+    <nav class="navbar navbar-expand-md navbar-dark sticky-top site-nav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Suubi T Jovan Sserubo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main">
+        <header class="page-head">
+            <div class="container">
+                <h1 class="mb-2">My Media Gallery</h1>
+                <p class="lead mb-0">Snapshots from my journey as a Software Engineering student and my self-motivation video.</p>
+            </div>
+        </header>
+
+        <section class="section" id="photos">
+            <div class="container">
+                <h2 class="mb-4">Photos</h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card gallery-card h-100">
+                            <img src="jovan.jpg" alt="Portrait of Suubi T Jovan Sserubo" class="gallery-img">
+                            <div class="card-body p-4">
+                                <h3 class="h5 card-title mb-1">Suubi T Jovan Sserubo</h3>
+                                <p class="card-text text-secondary mb-0">BSE Software Engineering student and aspiring front-end developer.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card gallery-card h-100">
+                            <img src="pan.jpg" alt="Suubi T Jovan Sserubo outdoors" class="gallery-img">
+                            <div class="card-body p-4">
+                                <h3 class="h5 card-title mb-1">Campus Portrait</h3>
+                                <p class="card-text text-secondary mb-0">Focused on learning clean web architecture and responsive design.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card gallery-card h-100">
+                            <img src="group.jpg" alt="Study group and peers" class="gallery-img">
+                            <div class="card-body p-4">
+                                <h3 class="h5 card-title mb-1">Group Collaboration</h3>
+                                <p class="card-text text-secondary mb-0">Working alongside classmates and study group peers.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
-             
-            <div class="col-12" col-md-6> 
-                <div class="card gallery-card h-100">
-                    <img src="group.jpg" alt="group" class="card-img-top" style="width: 300px; height: 200px;">
-                    <div class="card-body"></div>
-                    <p class="card-text">gruop photo</p>
-                    
+        </section>
+
+        <section class="section section-alt" id="video">
+            <div class="container">
+                <h2 class="mb-4">Why I Chose My Degree</h2>
+                <div class="video-box">
+                    <div class="ratio ratio-16x9">
+                        <video controls preload="metadata">
+                            <source src="hope.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
                 </div>
+                <p class="text-secondary text-center mt-3 mb-0">My self-motivation video: why I am pursuing Software Engineering and where I want it to take me.</p>
             </div>
         </section>
+    </main>
 
-        <section class="container my-5">
-            <h2 class="text-center mb-4">videos</h2>
-            <div class="video-box">
-                <video controls class="w-100">
-                    <video src="hope.mp4" type="video/mp4">
-                    Your browser does not support the video tag.</div>
-                </video>    
-        </section>
-    
-    
-    </div>
     <footer class="site-footer py-4">
- <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
-  <p class="mb-0">&copy; 2026 Suubi T Jovan Sserubo. All rights reserved.</p>
-  <ul class="nav">
-   <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-   <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-   <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-   <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-  </ul>
-  <div class="social">
-   <a href="https://www.linkedin.com/in/your-handle" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-   <a href="https://github.com/your-handle" aria-label="GitHub"><i class="bi bi-github"></i></a>
-   <a href="mailto:you@university.edu" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
-  </div>
- </div>
-</footer>
-    <script= src"https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-5">
+                    <h4 class="mb-1">Suubi T Jovan Sserubo</h4>
+                    <p class="small mb-0">BSE Software Engineering student at Bugema University and aspiring web developer.</p>
+                </div>
+                <div class="col-6 col-md-4">
+                    <ul class="nav justify-content-md-center">
+                        <li class="nav-item"><a class="nav-link px-2" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link px-2" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link px-2" href="gallery.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link px-2" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 text-end">
+                    <div class="social">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="mailto:info@bugemauniv.ac.ug" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary opacity-50 my-3">
+            <p class="small mb-0 text-center text-md-start">&copy; 2026 Suubi T Jovan Sserubo. All rights reserved.</p>
+        </div>
+    </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
